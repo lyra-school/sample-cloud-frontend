@@ -16,10 +16,10 @@ export class ImageService {
   }
 
   public getPresignedUploadUrl(request: PresignUploadRequest) {
-    return this.http.post<any>(`${this.apiUri}` + '/images', request)
+    return this.http.post<any>(`${this.apiUri}` + '/image', request)
   }
 
   public getPresignedDownloadUrl(request: PresignDownloadRequest) {
-    return this.http.post<any>(`${this.apiUri}` + '/images/download', request)
+    return this.http.post<any>(`${this.apiUri}` + '/image/download', request)
   }
 }
