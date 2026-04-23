@@ -1,0 +1,17 @@
+<h2>Add a contribution</h2>
+<hr>
+<label>
+    Select Image
+    <input type="file" accept="image/*" (change)="onFileSelected($event)" hidden />
+</label>
+<p *ngIf="selectedFileName">
+    Selected file: {{ selectedFileName }}
+</p>
+
+<label for="name">Text Description: </label>
+<input id="name" type="text" [formControl]="textDescription" />
+
+<label for="page">Current Page: </label>
+<input id="page" type="number" [formControl]="currentPage" />
+
+<button (click)="submit()">Submit</button>
