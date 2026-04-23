@@ -38,6 +38,6 @@ export class App {
     window.sessionStorage.clear();
   }
 
-  window.location.href = "https://eu-west-1wrnd3hhwp.auth.eu-west-1.amazoncognito.com/logout?client_id=3esk3pjqpqbglbmped2511uae6&logout_uri=google.com";
+  window.location.href = "https://eu-west-1wrnd3hhwp.auth.eu-west-1.amazoncognito.com/logout?client_id=3esk3pjqpqbglbmped2511uae6&logout_uri=https://master.d4o3jclth6qok.amplifyapp.com/";
 }
 }

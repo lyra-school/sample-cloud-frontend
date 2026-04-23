@@ -39,6 +39,8 @@ export class NewContribution {
     if (this.selectedFileName == undefined) {
       return;
     }
+    
+    console.log(this.selectedFileName);
     let presignData: PresignUploadRequest = { filename: this.selectedFileName };
 
     this.imageService.getPresignedUploadUrl(presignData).subscribe(response => {
