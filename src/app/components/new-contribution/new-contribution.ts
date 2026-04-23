@@ -36,7 +36,7 @@ export class NewContribution {
   }
 
   submit() {
-    if (this.selectedFileName == undefined || this.textDescription.value == null || this.currentPage.value == null || Number(this.currentPage.value) == 0) {
+    if (this.selectedFileName == undefined) {
       return;
     }
     let presignData: PresignUploadRequest = { filename: this.selectedFileName };
